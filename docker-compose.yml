@@ -1,0 +1,11 @@
+volumes:
+  heritrix_data:
+services:
+  heritrix:
+    image: localhost/heritrix:3.4.0
+    container_name: "heritrix"
+    restart: always
+    ports:
+      - "8443:8443"
+    volumes:
+      - /usr/local/wct:/usr/local/wct
